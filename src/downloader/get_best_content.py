@@ -2,7 +2,7 @@ import subprocess
 import sys
 # https://ytdlp.org/guides/yt-dlp-format-selection
 
-# Example call- python3 src/downloader/get_best_content.py "https://www.youtube.com/watch?v=v-IsUoDdeuY" "*00:00-0:15"
+# Example call- python3 src/downloader/get_best_content.py "https://www.youtube.com/watch?v=v-IsUoDdeuY" "*00:00-00:15"
 
 def get_best_content(link, timestamp = "*00:00-inf"):
     print("Fetching MP4", link)
